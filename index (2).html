@@ -1,0 +1,1383 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Нат Гид По Мадагаскару — Индивидуальные туры и экскурсии</title>
+  <meta name="description" content="Нат Гид По Мадагаскару — русскоговорящий гид и организатор индивидуальных туров по всему Мадагаскару без языкового барьера." />
+  <style>
+    :root {
+      --burgundy: #5C1A26;
+      --burgundy-dark: #43111B;
+      --gold: #C5A059;
+      --gold-light: #DFC286;
+      --ivory: #FAF7F2;
+      --ivory-alt: #F2ECE1;
+      --white: #FFFFFF;
+      --text-dark: #2A1E20;
+      --text-muted: #5E4F52;
+      --border-gold: rgba(197, 160, 89, 0.45);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--ivory);
+      color: var(--text-dark);
+      line-height: 1.65;
+    }
+
+    h1, h2, h3, .serif {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 700;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: rgba(250, 247, 242, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-gold);
+    }
+
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 0;
+      gap: 16px;
+    }
+
+    .brand {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--burgundy);
+      letter-spacing: 0.3px;
+    }
+
+    .brand span {
+      color: var(--gold);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--text-dark);
+    }
+
+    .nav-links a:hover {
+      color: var(--burgundy);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--gold);
+      border-radius: 30px;
+      overflow: hidden;
+      background: var(--white);
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      padding: 6px 14px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      color: var(--burgundy);
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--burgundy);
+      color: var(--ivory);
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      min-height: 76vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: var(--white);
+      background:
+        linear-gradient(180deg, rgba(67, 17, 27, 0.72) 0%, rgba(42, 14, 20, 0.82) 100%),
+        url('images/hero-madagascar.jpg') center/cover no-repeat,
+        radial-gradient(circle at center, #732332 0%, #3E0F18 100%);
+      padding: 80px 20px;
+      border-bottom: 3px solid var(--gold);
+    }
+
+    .hero-inner {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      padding: 6px 16px;
+      border-radius: 30px;
+      font-size: 0.85rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.3rem);
+      line-height: 1.2;
+      margin-bottom: 18px;
+      color: var(--ivory);
+    }
+
+    .hero p {
+      font-size: clamp(1.05rem, 2.2vw, 1.25rem);
+      color: #F3EAE0;
+      margin-bottom: 32px;
+      max-width: 680px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background-color: var(--gold);
+      color: var(--burgundy-dark);
+      font-weight: 700;
+      padding: 14px 28px;
+      border-radius: 6px;
+      font-size: 1rem;
+      transition: background 0.2s ease, transform 0.2s ease;
+      border: 1px solid var(--gold);
+      cursor: pointer;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--gold-light);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      display: inline-block;
+      background-color: transparent;
+      color: var(--ivory);
+      font-weight: 600;
+      padding: 14px 26px;
+      border-radius: 6px;
+      font-size: 1rem;
+      border: 1px solid var(--gold);
+      transition: background 0.2s ease;
+    }
+
+    .btn-outline:hover {
+      background-color: rgba(197, 160, 89, 0.18);
+    }
+
+    /* Sections */
+    section {
+      padding: 76px 0;
+    }
+
+    section.alt-bg {
+      background-color: var(--ivory-alt);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 48px auto;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.75rem, 3.5vw, 2.4rem);
+      color: var(--burgundy);
+      margin-bottom: 12px;
+    }
+
+    .divider {
+      width: 64px;
+      height: 3px;
+      background-color: var(--gold);
+      margin: 0 auto 16px auto;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 1.02rem;
+    }
+
+    /* Image Placeholder Helper */
+    .photo-box {
+      position: relative;
+      background: linear-gradient(135deg, #EADFD0 0%, #DFD0BC 100%);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .photo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      position: relative;
+      z-index: 2;
+    }
+
+    .photo-hint {
+      position: absolute;
+      z-index: 1;
+      text-align: center;
+      padding: 14px;
+      color: var(--burgundy);
+      font-size: 0.82rem;
+      font-weight: 600;
+      border: 1px dashed var(--gold);
+      border-radius: 6px;
+      background: rgba(250, 247, 242, 0.85);
+      max-width: 85%;
+    }
+
+    /* About */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.35fr;
+      gap: 42px;
+      align-items: center;
+    }
+
+    .about-photo {
+      height: 410px;
+      border-radius: 12px;
+      border: 2px solid var(--gold);
+      box-shadow: 0 12px 28px rgba(92, 26, 38, 0.08);
+    }
+
+    .about-content h3 {
+      font-size: 1.7rem;
+      color: var(--burgundy);
+      margin-bottom: 14px;
+    }
+
+    .about-content p {
+      margin-bottom: 18px;
+      color: var(--text-dark);
+    }
+
+    .check-list {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .check-list li {
+      position: relative;
+      padding-left: 26px;
+      font-weight: 500;
+    }
+
+    .check-list li::before {
+      content: "✦";
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+      font-weight: bold;
+    }
+
+    /* Circuits */
+    .circuits-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 26px;
+    }
+
+    .circuit-card {
+      background: var(--white);
+      border: 1px solid var(--border-gold);
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 8px 22px rgba(92, 26, 38, 0.05);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .circuit-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 30px rgba(92, 26, 38, 0.1);
+    }
+
+    .circuit-img {
+      height: 205px;
+      border-bottom: 2px solid var(--gold);
+    }
+
+    .circuit-body {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .circuit-tag {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--burgundy);
+      background: var(--ivory-alt);
+      border: 1px solid var(--border-gold);
+      padding: 3px 10px;
+      border-radius: 20px;
+      margin-bottom: 10px;
+    }
+
+    .circuit-body h3 {
+      font-size: 1.25rem;
+      color: var(--burgundy);
+      margin-bottom: 10px;
+      line-height: 1.35;
+    }
+
+    .circuit-route {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    .circuit-points {
+      list-style: none;
+      font-size: 0.92rem;
+      color: var(--text-dark);
+      margin-bottom: 20px;
+      flex: 1;
+    }
+
+    .circuit-points li {
+      margin-bottom: 6px;
+      padding-left: 16px;
+      position: relative;
+    }
+
+    .circuit-points li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+      font-weight: bold;
+    }
+
+    .card-btn {
+      display: block;
+      text-align: center;
+      padding: 11px 16px;
+      border-radius: 6px;
+      border: 1px solid var(--burgundy);
+      color: var(--burgundy);
+      font-weight: 700;
+      font-size: 0.92rem;
+      transition: all 0.2s ease;
+    }
+
+    .card-btn:hover {
+      background: var(--burgundy);
+      color: var(--ivory);
+    }
+
+    .flights-note {
+      margin-top: 32px;
+      text-align: center;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      background: var(--white);
+      border: 1px solid var(--border-gold);
+      padding: 14px 20px;
+      border-radius: 8px;
+    }
+
+    /* Services */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 22px;
+    }
+
+    .service-box {
+      background: var(--white);
+      border: 1px solid var(--border-gold);
+      border-radius: 10px;
+      padding: 26px 22px;
+      text-align: center;
+    }
+
+    .service-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: var(--burgundy);
+      color: var(--gold-light);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      margin-bottom: 14px;
+      border: 1px solid var(--gold);
+    }
+
+    .service-box h3 {
+      font-size: 1.15rem;
+      color: var(--burgundy);
+      margin-bottom: 8px;
+    }
+
+    .service-box p {
+      font-size: 0.93rem;
+      color: var(--text-muted);
+    }
+
+    /* Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 26px;
+    }
+
+    .gallery-card {
+      background: var(--white);
+      border: 1px solid var(--border-gold);
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 6px 18px rgba(92, 26, 38, 0.05);
+    }
+
+    .gallery-img {
+      height: 230px;
+      border-bottom: 2px solid var(--gold);
+    }
+
+    .gallery-caption {
+      padding: 18px 20px;
+    }
+
+    .gallery-caption h3 {
+      font-size: 1.12rem;
+      color: var(--burgundy);
+      margin-bottom: 8px;
+    }
+
+    .gallery-caption p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    /* Steps */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .step-item {
+      background: var(--white);
+      border: 1px solid var(--border-gold);
+      border-radius: 10px;
+      padding: 24px 20px;
+      position: relative;
+    }
+
+    .step-num {
+      display: inline-block;
+      width: 34px;
+      height: 34px;
+      line-height: 34px;
+      text-align: center;
+      border-radius: 50%;
+      background: var(--gold);
+      color: var(--burgundy-dark);
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .step-item h3 {
+      font-size: 1.08rem;
+      color: var(--burgundy);
+      margin-bottom: 6px;
+    }
+
+    .step-item p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* Contact */
+    .contact-section {
+      background-color: var(--burgundy);
+      color: var(--ivory);
+      border-top: 3px solid var(--gold);
+    }
+
+    .contact-section .section-header h2 {
+      color: var(--ivory);
+    }
+
+    .contact-section .section-header p {
+      color: #E8DCD3;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 36px;
+      align-items: start;
+    }
+
+    .contact-form {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--gold);
+      border-radius: 10px;
+      padding: 28px;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.9rem;
+      margin-bottom: 6px;
+      color: var(--gold-light);
+      font-weight: 600;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 6px;
+      border: 1px solid rgba(197, 160, 89, 0.6);
+      background: var(--ivory);
+      color: var(--text-dark);
+      font-size: 0.96rem;
+      font-family: inherit;
+    }
+
+    .form-group textarea {
+      min-height: 100px;
+      resize: vertical;
+    }
+
+    .direct-links {
+      display: grid;
+      gap: 14px;
+    }
+
+    .direct-card {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(197, 160, 89, 0.55);
+      padding: 16px 20px;
+      border-radius: 8px;
+      transition: background 0.2s ease;
+    }
+
+    .direct-card:hover {
+      background: rgba(197, 160, 89, 0.2);
+    }
+
+    .direct-badge {
+      width: 42px;
+      height: 42px;
+      border-radius: 8px;
+      background: var(--gold);
+      color: var(--burgundy-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 1.05rem;
+      flex-shrink: 0;
+    }
+
+    .direct-info strong {
+      display: block;
+      color: var(--gold-light);
+      font-size: 1rem;
+    }
+
+    .direct-info span {
+      font-size: 0.9rem;
+      color: #F3EAE0;
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--burgundy-dark);
+      color: #D6C7BE;
+      text-align: center;
+      padding: 24px 20px;
+      font-size: 0.88rem;
+      border-top: 1px solid rgba(197, 160, 89, 0.3);
+    }
+
+    /* Language Toggle Visibility */
+    body.lang-ru .fr { display: none !important; }
+    body.lang-fr .ru { display: none !important; }
+
+    @media (max-width: 820px) {
+      .nav-links {
+        display: none;
+      }
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .about-photo {
+        height: 320px;
+      }
+    }
+  </style>
+</head>
+<body class="lang-ru">
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-bar">
+      <a href="#" class="brand">
+        <span class="ru">Нат Гид <span>По Мадагаскару</span></span>
+        <span class="fr">Nat Guide <span>Madagascar</span></span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#about"><span class="ru">Обо мне</span><span class="fr">À propos</span></a>
+        <a href="#circuits"><span class="ru">Маршруты</span><span class="fr">Circuits</span></a>
+        <a href="#services"><span class="ru">Услуги</span><span class="fr">Services</span></a>
+        <a href="#gallery"><span class="ru">Фотогалерея</span><span class="fr">Galerie</span></a>
+        <a href="#contact"><span class="ru">Контакты</span><span class="fr">Contact</span></a>
+      </nav>
+
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn active" id="btn-ru" onclick="setLang('ru')">RU</button>
+        <button type="button" class="lang-btn" id="btn-fr" onclick="setLang('fr')">FR</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-badge">
+        <span class="ru">Мадагаскар • Индивидуальные туры</span>
+        <span class="fr">Madagascar • Circuits sur mesure</span>
+      </div>
+      <h1>
+        <span class="ru">Нат Гид По Мадагаскару</span>
+        <span class="fr">Nat Guide à Madagascar</span>
+      </h1>
+      <p>
+        <span class="ru">Индивидуальные и авторские путешествия по всему острову с русскоговорящим гидом — комфортно, безопасно и без языкового барьера.</span>
+        <span class="fr">Voyages individuels et circuits sur mesure à travers toute l'île avec un guide francophone et russophone — confort, sécurité et accompagnement complet.</span>
+      </p>
+      <div class="hero-actions">
+        <a href="#circuits" class="btn-primary">
+          <span class="ru">Посмотреть маршруты</span>
+          <span class="fr">Découvrir les circuits</span>
+        </a>
+        <a href="https://wa.me/261381656540" target="_blank" rel="noopener" class="btn-outline">
+          <span class="ru">Написать в WhatsApp</span>
+          <span class="fr">Écrire sur WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <h2>
+          <span class="ru">Обо мне</span>
+          <span class="fr">À propos de moi</span>
+        </h2>
+        <div class="divider"></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="photo-box about-photo">
+          <img src="images/nat-portrait.jpg" alt="Нат — гид по Мадагаскару" onerror="this.style.display='none'" />
+          <div class="photo-hint">
+            <span class="ru">Фото гида: images/nat-portrait.jpg</span>
+            <span class="fr">Photo du guide : images/nat-portrait.jpg</span>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <h3>
+            <span class="ru">Здравствуйте! Меня зовут Нат</span>
+            <span class="fr">Bonjour ! Je m'appelle Nat</span>
+          </h3>
+          <p>
+            <span class="ru">Я профессиональный русскоговорящий гид и организатор туров на Мадагаскаре. Работаю по всему острову и помогаю путешественникам открыть настоящую природу, культуру и уникальных животных нашей страны без стресса и языкового барьера.</span>
+            <span class="fr">Je suis guide touristique russophone et organisateur de circuits à Madagascar. J'interviens sur l'ensemble de l'île pour faire découvrir la nature, la culture et la faune unique du pays en toute sérénité.</span>
+          </p>
+          <p>
+            <span class="ru">Каждый маршрут составляется персонально под ваши интересы, даты и темп отдыха — от прогулок по тропическим лесам и наблюдения за лемурами до отдыха на побережье Индийского океана.</span>
+            <span class="fr">Chaque itinéraire est conçu selon vos envies, vos dates et votre rythme — de la découverte des forêts tropicales et des lémuriens jusqu'à la détente au bord de l'océan Indien.</span>
+          </p>
+
+          <ul class="check-list">
+            <li>
+              <span class="ru">Свободное общение на русском, французском и малагасийском языках</span>
+              <span class="fr">Communication fluide en russe, français et malgache</span>
+            </li>
+            <li>
+              <span class="ru">Прямая организация туров без посредников и лишних комиссий</span>
+              <span class="fr">Organisation directe sans intermédiaires</span>
+            </li>
+            <li>
+              <span class="ru">Проверенные отели (с завтраками), надёжный транспорт и опытные водители</span>
+              <span class="fr">Hôtels sélectionnés (avec petit-déjeuner), véhicules fiables et chauffeurs expérimentés</span>
+            </li>
+            <li>
+              <span class="ru">Сопровождение и поддержка 24/7 на протяжении всей поездки</span>
+              <span class="fr">Accompagnement et assistance 24h/24 tout au long du séjour</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Circuits -->
+  <section id="circuits" class="alt-bg">
+    <div class="container">
+      <div class="section-header">
+        <h2>
+          <span class="ru">Популярные маршруты</span>
+          <span class="fr">Circuits & Itinéraires</span>
+        </h2>
+        <div class="divider"></div>
+        <p>
+          <span class="ru">Каждый маршрут можно адаптировать под ваши даты, количество участников и пожелания по комфорту.</span>
+          <span class="fr">Chaque itinéraire est modulable selon vos dates, le nombre de participants et vos préférences.</span>
+        </p>
+      </div>
+
+      <div class="circuits-grid">
+        <!-- Circuit 1 -->
+        <article class="circuit-card">
+          <div class="photo-box circuit-img">
+            <img src="images/circuit-est-mantasoa.jpg" alt="Восток: Лемуры и озеро Мантасуа" onerror="this.style.display='none'" />
+            <div class="photo-hint">images/circuit-est-mantasoa.jpg</div>
+          </div>
+          <div class="circuit-body">
+            <span class="circuit-tag">
+              <span class="ru">6 дней / 5 ночей</span>
+              <span class="fr">6 jours / 5 nuits</span>
+            </span>
+            <h3>
+              <span class="ru">Восток: Лемуры и озеро Мантасуа</span>
+              <span class="fr">L'Est : Lémuriens et lac Mantasoa</span>
+            </h3>
+            <div class="circuit-route">
+              <span class="ru">Антананариву • Андасибе • Пальмариум • Мантасуа</span>
+              <span class="fr">Antananarivo • Andasibe • Palmarium • Mantasoa</span>
+            </div>
+            <ul class="circuit-points">
+              <li>
+                <span class="ru">Национальный парк Андасибе-Мантадия и пение лемуров индри</span>
+                <span class="fr">Parc national d'Andasibe-Mantadia et observation des indris</span>
+              </li>
+              <li>
+                <span class="ru">Заповедник Пальмариум и прогулка по каналу Пангалан</span>
+                <span class="fr">Réserve du Palmarium et navigation sur le canal des Pangalanes</span>
+              </li>
+              <li>
+                <span class="ru">Отдых на природе у озера в отеле Mantasoa Lodge</span>
+                <span class="fr">Détente au bord du lac au Mantasoa Lodge</span>
+              </li>
+            </ul>
+            <a href="#contact" onclick="selectCircuit('Восток: Лемуры и озеро Мантасуа (6 дней)')" class="card-btn">
+              <span class="ru">Запросить программу</span>
+              <span class="fr">Demander le programme</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Circuit 2 -->
+        <article class="circuit-card">
+          <div class="photo-box circuit-img">
+            <img src="images/circuit-ouest-baobabs.jpg" alt="Запад и Аллея Баобабов" onerror="this.style.display='none'" />
+            <div class="photo-hint">images/circuit-ouest-baobabs.jpg</div>
+          </div>
+          <div class="circuit-body">
+            <span class="circuit-tag">
+              <span class="ru">7 дней / 6 ночей</span>
+              <span class="fr">7 jours / 6 nuits</span>
+            </span>
+            <h3>
+              <span class="ru">Запад и Аллея Баобабов</span>
+              <span class="fr">L'Ouest et l'Allée des Baobabs</span>
+            </h3>
+            <div class="circuit-route">
+              <span class="ru">Мантасуа • Андасибе • Киринди • Морондава</span>
+              <span class="fr">Mantasoa • Andasibe • Kirindy • Morondava</span>
+            </div>
+            <ul class="circuit-points">
+              <li>
+                <span class="ru">Знаменитая Аллея Баобабов на рассвете и на закате</span>
+                <span class="fr">Célèbre Allée des Baobabs au lever et au coucher du soleil</span>
+              </li>
+              <li>
+                <span class="ru">Сухой лес Киринди и знакомство с редкой фауной запада</span>
+                <span class="fr">Forêt sèche de Kirindy et découverte de la faune de l'Ouest</span>
+              </li>
+              <li>
+                <span class="ru">Отдых на побережье в отеле Laguna Beach в Морондаве</span>
+                <span class="fr">Séjour balnéaire à l'hôtel Laguna Beach à Morondava</span>
+              </li>
+            </ul>
+            <a href="#contact" onclick="selectCircuit('Запад и Аллея Баобабов (7 дней)')" class="card-btn">
+              <span class="ru">Запросить программу</span>
+              <span class="fr">Demander le programme</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Circuit 3 -->
+        <article class="circuit-card">
+          <div class="photo-box circuit-img">
+            <img src="images/circuit-sainte-marie.jpg" alt="Остров Сент-Мари" onerror="this.style.display='none'" />
+            <div class="photo-hint">images/circuit-sainte-marie.jpg</div>
+          </div>
+          <div class="circuit-body">
+            <span class="circuit-tag">
+              <span class="ru">Отдых на океане</span>
+              <span class="fr">Séjour île & océan</span>
+            </span>
+            <h3>
+              <span class="ru">Остров Сент-Мари (Нуси-Бураха)</span>
+              <span class="fr">Île Sainte-Marie (Nosy Boraha)</span>
+            </h3>
+            <div class="circuit-route">
+              <span class="ru">Сент-Мари • Остров Иль-о-Натт • Лагуны</span>
+              <span class="fr">Sainte-Marie • Île aux Nattes • Lagons</span>
+            </div>
+            <ul class="circuit-points">
+              <li>
+                <span class="ru">Уединённые песчаные пляжи, кокосовые пальмы и тёплый океан</span>
+                <span class="fr">Plages paisibles, cocotiers et eaux turquoise de l'océan Indien</span>
+              </li>
+              <li>
+                <span class="ru">Наблюдение за горбатыми китами в сезон (июль – сентябрь)</span>
+                <span class="fr">Observation des baleines à bosse en saison (juillet – septembre)</span>
+              </li>
+              <li>
+                <span class="ru">Морские прогулки, снорклинг и экскурсии по острову</span>
+                <span class="fr">Excursions en pirogue, snorkeling et découverte de l'île</span>
+              </li>
+            </ul>
+            <a href="#contact" onclick="selectCircuit('Остров Сент-Мари')" class="card-btn">
+              <span class="ru">Запросить программу</span>
+              <span class="fr">Demander le programme</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Circuit 4 -->
+        <article class="circuit-card">
+          <div class="photo-box circuit-img">
+            <img src="images/circuit-sur-mesure.jpg" alt="Индивидуальный маршрут" onerror="this.style.display='none'" />
+            <div class="photo-hint">images/circuit-sur-mesure.jpg</div>
+          </div>
+          <div class="circuit-body">
+            <span class="circuit-tag">
+              <span class="ru">От 1 до 30 дней</span>
+              <span class="fr">De 1 à 30 jours</span>
+            </span>
+            <h3>
+              <span class="ru">Индивидуальный маршрут и экскурсии</span>
+              <span class="fr">Circuit sur mesure & excursions</span>
+            </h3>
+            <div class="circuit-route">
+              <span class="ru">Антананариву и любой регион Мадагаскара</span>
+              <span class="fr">Antananarivo et toute région de Madagascar</span>
+            </div>
+            <ul class="circuit-points">
+              <li>
+                <span class="ru">Однодневные экскурсии по столице и окрестностям</span>
+                <span class="fr">Excursions à la journée à Antananarivo et ses environs</span>
+              </li>
+              <li>
+                <span class="ru">Семейные поездки, фототуры и знакомство с культурой</span>
+                <span class="fr">Voyages en famille, photo-tours et immersion culturelle</span>
+              </li>
+              <li>
+                <span class="ru">Полная адаптация маршрута под ваши даты и пожелания</span>
+                <span class="fr">Itinéraire entièrement personnalisé selon vos attentes</span>
+              </li>
+            </ul>
+            <a href="#contact" onclick="selectCircuit('Индивидуальный маршрут')" class="card-btn">
+              <span class="ru">Составить маршрут</span>
+              <span class="fr">Créer mon itinéraire</span>
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <div class="flights-note">
+        <span class="ru">ℹ Международные и внутренние авиабилеты не входят в организацию наземной программы, но я всегда подскажу удобные рейсы под ваш маршрут.</span>
+        <span class="fr">ℹ Les vols internationaux et intérieurs ne sont pas inclus dans les prestations terrestres, mais je vous conseille sur les meilleurs horaires adaptés à votre itinéraire.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header">
+        <h2>
+          <span class="ru">Мои услуги</span>
+          <span class="fr">Mes services</span>
+        </h2>
+        <div class="divider"></div>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-box">
+          <div class="service-icon">🧭</div>
+          <h3>
+            <span class="ru">Индивидуальные туры</span>
+            <span class="fr">Circuits privés</span>
+          </h3>
+          <p>
+            <span class="ru">Разработка уникального маршрута по всему Мадагаскару для пар, семей и небольших компаний.</span>
+            <span class="fr">Conception d'itinéraires personnalisés partout à Madagascar pour couples, familles et petits groupes.</span>
+          </p>
+        </div>
+
+        <div class="service-box">
+          <div class="service-icon">🏛</div>
+          <h3>
+            <span class="ru">Экскурсии на 1 день</span>
+            <span class="fr">Excursions à la journée</span>
+          </h3>
+          <p>
+            <span class="ru">Прогулки по Антананариву, королевскому холму Амбохиманга и паркам рядом со столицей.</span>
+            <span class="fr">Visites d'Antananarivo, de la colline royale d'Ambohimanga et des parcs autour de la capitale.</span>
+          </p>
+        </div>
+
+        <div class="service-box">
+          <div class="service-icon">🚙</div>
+          <h3>
+            <span class="ru">Транспорт и отели</span>
+            <span class="fr">Logistique & Hôtels</span>
+          </h3>
+          <p>
+            <span class="ru">Подбор и бронирование отелей с завтраками, комфортный автомобиль с опытным водителем.</span>
+            <span class="fr">Sélection et réservation d'hôtels avec petit-déjeuner, véhicule confortable avec chauffeur expérimenté.</span>
+          </p>
+        </div>
+
+        <div class="service-box">
+          <div class="service-icon">📸</div>
+          <h3>
+            <span class="ru">Фототуры и природа</span>
+            <span class="fr">Nature & Photographie</span>
+          </h3>
+          <p>
+            <span class="ru">Посещение лучших смотровых площадок и заповедников в оптимальное время для съёмки.</span>
+            <span class="fr">Accès aux plus beaux points de vue et réserves naturelles aux meilleurs moments de la journée.</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="alt-bg">
+    <div class="container">
+      <div class="section-header">
+        <h2>
+          <span class="ru">Мадагаскар моими глазами</span>
+          <span class="fr">Madagascar en images</span>
+        </h2>
+        <div class="divider"></div>
+        <p>
+          <span class="ru">Атмосфера острова, встречи с редкими животными и пейзажи, которые ждут вас в путешествии.</span>
+          <span class="fr">L'atmosphère de l'île, les rencontres avec la faune endémique et les paysages qui vous attendent.</span>
+        </p>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- Photo 1 -->
+        <div class="gallery-card">
+          <div class="photo-box gallery-img">
+            <img src="images/galerie-1.jpg" alt="Индри — самый большой лемур Мадагаскара" onerror="this.style.display='none'" />
+            <div class="photo-hint">images/galerie-1.jpg</div>
+          </div>
+          <div class="gallery-caption">
+            <h3>
+              <span class="ru">Индри — самый большой лемур Мадагаскара</span>
+              <span class="fr">L'Indri — le plus grand lémurien de Madagascar</span>
+            </h3>
+            <p>
+              <span class="ru">Встреча с этими удивительными животными в тропическом лесу Андасибе оставляет незабываемые впечатления. Их громкое и мелодичное утреннее пение разносится по всему лесу на несколько километров.</span>
+              <span class="fr">La rencontre avec ces animaux fascinants dans la forêt tropicale d'Andasibe laisse un souvenir inoubliable. Leur chant matinal puissant et mélodieux résonne à travers toute la forêt sur plusieurs kilomètres.</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Photo 2 -->
+        <div class="gallery-card">
+          <div class="photo-box gallery-img">
+            <img src="images/galerie-2.jpg" alt="Удивительный мир хамелеонов" onerror="this.style.display='none'" />
+            <div class="photo-hint">images/galerie-2.jpg</div>
+          </div>
+          <div class="gallery-caption">
+            <h3>
+              <span class="ru">Удивительный мир хамелеонов</span>
+              <span class="fr">Le monde fascinant des caméléons</span>
+            </h3>
+            <p>
+              <span class="ru">На Мадагаскаре обитает почти половина всех видов хамелеонов нашей планеты — от крошечных, размером с ноготь, до крупных и ярких лесных обитателей. Во время прогулок с гидом вы научитесь замечать их среди листвы.</span>
+              <span class="fr">Madagascar abrite près de la moitié de toutes les espèces de caméléons de la planète, des plus minuscules aux spécimens forestiers les plus colorés. Lors de nos balades, vous apprendrez à les repérer dans le feuillage.</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Photo 3 -->
+        <div class="gallery-card">
+          <div class="photo-box gallery-img">
+            <img src="images/galerie-3.jpg" alt="Величественная Аллея Баобабов на закате" onerror="this.style.display='none'" />
+            <div class="photo-hint">images/galerie-3.jpg</div>
+          </div>
+          <div class="gallery-caption">
+            <h3>
+              <span class="ru">Величественная Аллея Баобабов на закате</span>
+              <span class="fr">La majestueuse Allée des Baobabs au coucher du soleil</span>
+            </h3>
+            <p>
+              <span class="ru">Эти древние деревья-гиганты, которым более 800 лет, стали настоящим символом острова. На закате солнце окрашивает небо в золотые и багровые тона, создавая идеальную атмосферу для фотографий.</span>
+              <span class="fr">Ces arbres géants millénaires, âgés de plus de 800 ans, sont le véritable symbole de l'île. Au crépuscule, le soleil pare le ciel de teintes dorées et pourpres, offrant un décor idéal pour la photographie.</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Photo 4 -->
+        <div class="gallery-card">
+          <div class="photo-box gallery-img">
+            <img src="images/galerie-4.jpg" alt="Спокойствие и природа озера Мантасуа" onerror="this.style.display='none'" />
+            <div class="photo-hint">images/galerie-4.jpg</div>
+          </div>
+          <div class="gallery-caption">
+            <h3>
+              <span class="ru">Спокойствие и природа озера Мантасуа</span>
+              <span class="fr">La sérénité et la nature du lac Mantasoa</span>
+            </h3>
+            <p>
+              <span class="ru">Всего в нескольких часах езды от столицы находится живописный горный край с сосновыми лесами и чистым озером. Это идеальное место для отдыха на природе, прогулок на лодке и перезагрузки в тишине.</span>
+              <span class="fr">À seulement quelques heures de la capitale s'étend cette région verdoyante entourée de forêts de pins et d'un lac paisible. C'est l'endroit idéal pour se ressourcer au calme et profiter d'une balade en bateau.</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Photo 5 -->
+        <div class="gallery-card">
+          <div class="photo-box gallery-img">
+            <img src="images/galerie-5.jpg" alt="Тропическая флора восточного побережья" onerror="this.style.display='none'" />
+            <div class="photo-hint">images/galerie-5.jpg</div>
+          </div>
+          <div class="gallery-caption">
+            <h3>
+              <span class="ru">Тропическая флора восточного побережья</span>
+              <span class="fr">La flore tropicale de la côte Est</span>
+            </h3>
+            <p>
+              <span class="ru">Влажные леса востока богаты редкими растениями: здесь растут дикие орхидеи, древовидные папоротники и знаменитая равенала — «дерево путешественников», которое хранит чистую дождевую воду в своих листьях.</span>
+              <span class="fr">Les forêts humides de l'Est regorgent de plantes rares : orchidées sauvages, fougères arborescentes et le célèbre ravinala — « l'arbre du voyageur », qui conserve l'eau de pluie pure au cœur de ses feuilles.</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Photo 6 -->
+        <div class="gallery-card">
+          <div class="photo-box gallery-img">
+            <img src="images/galerie-6.jpg" alt="Лазурные берега острова Сент-Мари" onerror="this.style.display='none'" />
+            <div class="photo-hint">images/galerie-6.jpg</div>
+          </div>
+          <div class="gallery-caption">
+            <h3>
+              <span class="ru">Лазурные берега острова Сент-Мари</span>
+              <span class="fr">Les rivages turquoise de l'île Sainte-Marie</span>
+            </h3>
+            <p>
+              <span class="ru">Уединённые песчаные пляжи, кокосовые пальмы и тёплый Индийский океан. С июля по сентябрь в здешние воды приплывают горбатые киты, за которыми можно наблюдать с близкого расстояния.</span>
+              <span class="fr">Des plages de sable fin préservées, des cocotiers et les eaux chaudes de l'océan Indien. De juillet à septembre, les baleines à bosse rejoignent ces eaux calmes où l'on peut les observer de près.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Steps -->
+  <section>
+    <div class="container">
+      <div class="section-header">
+        <h2>
+          <span class="ru">Как проходит организация поездки</span>
+          <span class="fr">Comment organiser votre voyage</span>
+        </h2>
+        <div class="divider"></div>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-item">
+          <span class="step-num">1</span>
+          <h3>
+            <span class="ru">Заявка и знакомство</span>
+            <span class="fr">Premier contact</span>
+          </h3>
+          <p>
+            <span class="ru">Вы пишете мне в WhatsApp, Telegram или через форму на сайте, указывая примерные даты и интересы.</span>
+            <span class="fr">Vous m'écrivez sur WhatsApp, Telegram ou via le formulaire en indiquant vos dates et vos envies.</span>
+          </p>
+        </div>
+
+        <div class="step-item">
+          <span class="step-num">2</span>
+          <h3>
+            <span class="ru">Подбор маршрута</span>
+            <span class="fr">Création du programme</span>
+          </h3>
+          <p>
+            <span class="ru">Я предлагаю подробный план по дням с рекомендациями по переездам, паркам и отелям.</span>
+            <span class="fr">Je vous propose un programme détaillé jour par jour avec les étapes, parcs et hébergements.</span>
+          </p>
+        </div>
+
+        <div class="step-item">
+          <span class="step-num">3</span>
+          <h3>
+            <span class="ru">Согласование и бронь</span>
+            <span class="fr">Validation & Réservation</span>
+          </h3>
+          <p>
+            <span class="ru">После утверждения деталей я бронирую выбранные отели, автомобиль с водителем и гидов в парках.</span>
+            <span class="fr">Une fois le circuit validé, je réserve les hôtels, le véhicule avec chauffeur et les entrées des parcs.</span>
+          </p>
+        </div>
+
+        <div class="step-item">
+          <span class="step-num">4</span>
+          <h3>
+            <span class="ru">Встреча на Мадагаскаре</span>
+            <span class="fr">Accueil à Madagascar</span>
+          </h3>
+          <p>
+            <span class="ru">Встречаю вас по прилёте и сопровождаю на протяжении всего путешествия по острову.</span>
+            <span class="fr">Je vous accueille dès votre arrivée et vous accompagne tout au long de votre séjour.</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>
+          <span class="ru">Связаться со мной</span>
+          <span class="fr">Me contacter</span>
+        </h2>
+        <div class="divider"></div>
+        <p>
+          <span class="ru">Напишите мне удобным способом — я отвечу на все вопросы и помогу спланировать ваше путешествие на Мадагаскар.</span>
+          <span class="fr">Écrivez-moi par le moyen qui vous convient le mieux — je répondrai à vos questions et préparerai votre itinéraire.</span>
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <form class="contact-form" onsubmit="sendToWhatsApp(event)">
+          <div class="form-group">
+            <label for="client-name">
+              <span class="ru">Ваше имя</span>
+              <span class="fr">Votre nom</span>
+            </label>
+            <input type="text" id="client-name" required placeholder="Александр / Marie" />
+          </div>
+
+          <div class="form-group">
+            <label for="client-dates">
+              <span class="ru">Желаемые даты и количество человек</span>
+              <span class="fr">Dates souhaitées et nombre de personnes</span>
+            </label>
+            <input type="text" id="client-dates" placeholder="Например: октябрь, 2 человека" />
+          </div>
+
+          <div class="form-group">
+            <label for="client-circuit">
+              <span class="ru">Интересующий маршрут</span>
+              <span class="fr">Circuit souhaité</span>
+            </label>
+            <select id="client-circuit">
+              <option value="Индивидуальный маршрут">Индивидуальный маршрут / Circuit sur mesure</option>
+              <option value="Восток: Лемуры и озеро Мантасуа (6 дней)">Восток: Лемуры и озеро Мантасуа (6 дней)</option>
+              <option value="Запад и Аллея Баобабов (7 дней)">Запад и Аллея Баобабов (7 дней)</option>
+              <option value="Остров Сент-Мари">Остров Сент-Мари / Île Sainte-Marie</option>
+              <option value="Однодневная экскурсия">Однодневная экскурсия / Excursion à la journée</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="client-msg">
+              <span class="ru">Ваши пожелания</span>
+              <span class="fr">Vos souhaits ou questions</span>
+            </label>
+            <textarea id="client-msg" placeholder="Расскажите, что бы вы хотели увидеть на Мадагаскаре..."></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary" style="width: 100%;">
+            <span class="ru">Отправить заявку в WhatsApp</span>
+            <span class="fr">Envoyer la demande sur WhatsApp</span>
+          </button>
+        </form>
+
+        <div class="direct-links">
+          <a href="https://wa.me/261381656540" target="_blank" rel="noopener" class="direct-card">
+            <div class="direct-badge">WA</div>
+            <div class="direct-info">
+              <strong>WhatsApp</strong>
+              <span>+261 38 16 565 40</span>
+            </div>
+          </a>
+
+          <a href="https://t.me/+261381656540" target="_blank" rel="noopener" class="direct-card">
+            <div class="direct-badge">TG</div>
+            <div class="direct-info">
+              <strong>Telegram</strong>
+              <span>+261 38 16 565 40</span>
+            </div>
+          </a>
+
+          <a href="https://www.instagram.com/nantenaina_mg" target="_blank" rel="noopener" class="direct-card">
+            <div class="direct-badge">IG</div>
+            <div class="direct-info">
+              <strong>Instagram</strong>
+              <span>@nantenaina_mg</span>
+            </div>
+          </a>
+
+          <a href="mailto:nantenaina178@gmail.com" class="direct-card">
+            <div class="direct-badge">@</div>
+            <div class="direct-info">
+              <strong>Email</strong>
+              <span>nantenaina178@gmail.com</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>
+        <span class="ru">© 2026 Нат Гид По Мадагаскару — Индивидуальные туры и экскурсии по всему Мадагаскару.</span>
+        <span class="fr">© 2026 Nat Guide Madagascar — Circuits individuels et excursions sur mesure à Madagascar.</span>
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      document.body.className = 'lang-' + lang;
+      document.documentElement.lang = lang;
+      document.getElementById('btn-ru').classList.toggle('active', lang === 'ru');
+      document.getElementById('btn-fr').classList.toggle('active', lang === 'fr');
+    }
+
+    function selectCircuit(circuitName) {
+      var select = document.getElementById('client-circuit');
+      for (var i = 0; i < select.options.length; i++) {
+        if (select.options[i].value === circuitName) {
+          select.selectedIndex = i;
+          break;
+        }
+      }
+    }
+
+    function sendToWhatsApp(event) {
+      event.preventDefault();
+      var name = document.getElementById('client-name').value.trim();
+      var dates = document.getElementById('client-dates').value.trim();
+      var circuit = document.getElementById('client-circuit').value;
+      var msg = document.getElementById('client-msg').value.trim();
+
+      var text = "Здравствуйте, Нат! Заявка с сайта:
+" +
+                 "• Имя: " + name + "
+" +
+                 (dates ? "• Даты и состав: " + dates + "
+" : "") +
+                 "• Маршрут: " + circuit + "
+" +
+                 (msg ? "• Пожелания: " + msg : "");
+
+      var url = "https://wa.me/261381656540?text=" + encodeURIComponent(text);
+      window.open(url, "_blank");
+    }
+  </script>
+</body>
+</html>
